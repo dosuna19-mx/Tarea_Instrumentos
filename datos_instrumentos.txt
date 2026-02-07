@@ -1,0 +1,3 @@
+100,Evaluación de la percepción del estrés,identificar,test,Andres Maximiliano,false,true,true,true,Avenida Alamos 1423
+103,Manejo del Estrés,manejar,cuestionario,Ernesto Fonseca,true,false,false,true,Avenida Porticos del Valle 1139
+104,Peguntas de interes personal,manejar,escala,Ernesto Fonseca,false,false,false,true,Avenida Porticos del Valle 1139
